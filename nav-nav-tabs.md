@@ -1,9 +1,6 @@
 hace una lista horizontal
 ```
-<div class="container">
-    <div class="container">
-      <h2>Módulos do curso 2017-2018</h2>
-      <p>IEA A Sangriña</p>
+
 <ul class="nav nav-tabs">
         <li class="nav-item">
           <a class="nav-link" href="sr.html">Servizos en Rede</a>
